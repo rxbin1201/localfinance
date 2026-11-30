@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LocalFinance – Support</title>
+<meta name="description" content="Hilfe und Kontakt für LocalFinance – deine Finanzen, nur auf deinem iPhone.">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #111111; --muted: #6b6b6b; --line: #e6e6e6; --card: #f6f6f6;
+    --accent: #1f9d55;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #000000; --fg: #f2f2f2; --muted: #9a9a9a; --line: #262626; --card: #111111; --accent: #34c768; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+  .lang { display: flex; gap: 4px; }
+  .lang button {
+    font: inherit; font-size: 14px; padding: 4px 10px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: transparent; color: var(--muted);
+  }
+  .lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+  .eyebrow { font-size: 14px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+  h1 { font-size: 44px; line-height: 1.05; letter-spacing: -.02em; margin: 0 0 16px; font-weight: 800; }
+  h2 { font-size: 24px; letter-spacing: -.01em; margin: 48px 0 12px; font-weight: 700; }
+  .lead { font-size: 20px; color: var(--muted); margin: 0; }
+  .contact {
+    margin-top: 32px; padding: 24px; border-radius: 20px; background: var(--card);
+  }
+  .contact p { margin: 0 0 12px; }
+  .mail {
+    display: inline-block; font-weight: 600; color: var(--bg); background: var(--fg);
+    padding: 12px 20px; border-radius: 999px; text-decoration: none;
+  }
+  .hint { font-size: 15px; color: var(--muted); margin: 12px 0 0 !important; }
+  details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+  details:first-of-type { border-top: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--muted); font-weight: 400; }
+  details[open] summary::after { content: "–"; }
+  details p, details ul { margin: 10px 0 0; color: var(--fg); }
+  details ul { padding-left: 20px; }
+  footer { margin-top: 56px; font-size: 14px; color: var(--muted); }
+  a { color: inherit; }
+  [data-lang] { display: none; }
+  html[lang="de"] [data-lang="de"], html[lang="en"] [data-lang="en"] { display: block; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">LocalFinance · Support</p>
+    <div class="lang" role="group" aria-label="Sprache / Language">
+      <button type="button" data-set="de" aria-pressed="true">DE</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <!-- ===================== DEUTSCH ===================== -->
+  <section data-lang="de">
+    <h1>Wie können wir helfen?</h1>
+    <p class="lead">Deine Finanzen. Nur auf deinem iPhone. Kein Abo.</p>
+
+    <div class="contact">
+      <p>Fragen, Probleme oder Ideen? Schreib uns – wir antworten in der Regel innerhalb von zwei Werktagen.</p>
+      <a class="mail" href="mailto:localfinance@icloud.com?subject=LocalFinance%20Support">localfinance@icloud.com</a>
+      <p class="hint">Hilfreich: iPhone-Modell, iOS-Version, App-Version (Einstellungen) und bei Bankfehlern den Text unter „Details“. Bitte schick uns niemals PIN, TAN oder Zugangsdaten.</p>
+    </div>
+
+    <h2>Häufige Fragen</h2>
+
+    <details>
+      <summary>Wo werden meine Daten gespeichert?</summary>
+      <p>Ausschließlich auf deinem iPhone. LocalFinance hat kein Benutzerkonto, keinen eigenen Server, keine Analyse-Dienste und kein Tracking. Wir können deine Daten weder sehen noch wiederherstellen.</p>
+    </details>
+
+    <details>
+      <summary>Welche Banken kann ich verbinden?</summary>
+      <p>Der Abruf läuft per FinTS direkt von deinem iPhone zu deiner Bank – ohne Zwischenanbieter. Unterstützt werden derzeit Volksbanken/Raiffeisenbanken und die ING; weitere Banken folgen. Alle anderen Konten kannst du per CSV-Import aus dem Online-Banking oder manuell führen.</p>
+    </details>
+
+    <details>
+      <summary>Was passiert mit meinen Bank-Zugangsdaten?</summary>
+      <p>Anmeldename und – nur wenn du es erlaubst – PIN liegen im Schlüsselbund dieses iPhones: nicht in iCloud, nicht in Backups. „Verbindung trennen“ entfernt sie wieder.</p>
+    </details>
+
+    <details>
+      <summary>Der Bankabruf schlägt fehl. Was kann ich tun?</summary>
+      <ul>
+        <li>Prüfe, ob Online-Banking bei deiner Bank freigeschaltet ist und du dich im Browser anmelden kannst.</li>
+        <li>Bestätige die Freigabe in deiner Banking-App, wenn LocalFinance danach fragt.</li>
+        <li>Versuch es nach einigen Minuten erneut – manche Banken haben Wartungsfenster.</li>
+        <li>Hilft das nicht, schick uns den Text unter „Details“ der Fehlermeldung.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>Wie sichere ich meine Daten oder ziehe auf ein neues iPhone um?</summary>
+      <p>Unter Einstellungen → Backup &amp; Export erstellst du ein Backup (optional mit Passwort verschlüsselt). Lege es z. B. in der Dateien-App ab und spiele es auf dem neuen iPhone über „Backup wiederherstellen“ ein. Bankzugänge musst du danach neu eingeben.</p>
+    </details>
+
+    <details>
+      <summary>Ich habe Pro gekauft, aber es ist nicht freigeschaltet.</summary>
+      <p>Tippe im Pro-Fenster auf „Käufe wiederherstellen“ und melde dich mit derselben Apple-ID an, mit der du gekauft hast. Pro ist ein Einmalkauf – kein Abo.</p>
+    </details>
+
+    <details>
+      <summary>Wie bekomme ich eine Erstattung?</summary>
+      <p>Käufe laufen über Apple. Eine Erstattung beantragst du unter <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    </details>
+
+    <details>
+      <summary>Wie lösche ich alle meine Daten?</summary>
+      <p>Unter Einstellungen → „Alles löschen“. Dabei werden auch gespeicherte Bankzugangsdaten entfernt. Alternativ löscht das Entfernen der App alle Daten von deinem iPhone.</p>
+    </details>
+
+    <footer>© 2026 LocalFinance</footer>
+  </section>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <section data-lang="en">
+    <h1>How can we help?</h1>
+    <p class="lead">Your finances. Only on your iPhone. No subscription.</p>
+
+    <div class="contact">
+      <p>Questions, problems or ideas? Email us – we usually reply within two business days.</p>
+      <a class="mail" href="mailto:localfinance@icloud.com?subject=LocalFinance%20Support">localfinance@icloud.com</a>
+      <p class="hint">Helpful: iPhone model, iOS version, app version (Settings) and, for bank errors, the text under “Details”. Never send us your PIN, TAN or login credentials.</p>
+    </div>
+
+    <h2>FAQ</h2>
+
+    <details>
+      <summary>Where is my data stored?</summary>
+      <p>Only on your iPhone. LocalFinance has no user account, no server of its own, no analytics and no tracking. We can neither see nor restore your data.</p>
+    </details>
+
+    <details>
+      <summary>Which banks can I connect?</summary>
+      <p>Transactions are fetched via FinTS directly from your iPhone to your bank – no third party in between. Currently supported: German Volksbanken/Raiffeisenbanken and ING; more banks will follow. Any other account can be imported via CSV from your online banking or kept manually.</p>
+    </details>
+
+    <details>
+      <summary>What happens to my bank credentials?</summary>
+      <p>Your login name and – only if you allow it – your PIN are stored in this iPhone’s keychain: not in iCloud, not in backups. “Disconnect” removes them.</p>
+    </details>
+
+    <details>
+      <summary>Fetching from my bank fails. What can I do?</summary>
+      <ul>
+        <li>Make sure online banking is enabled and you can log in via your browser.</li>
+        <li>Approve the request in your banking app when LocalFinance asks for it.</li>
+        <li>Try again in a few minutes – some banks have maintenance windows.</li>
+        <li>If that doesn’t help, send us the text under “Details” of the error message.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>How do I back up my data or move to a new iPhone?</summary>
+      <p>Go to Settings → Backup &amp; export to create a backup (optionally password-encrypted). Save it e.g. in the Files app and import it on the new iPhone via “Restore backup”. You’ll need to re-enter your bank logins afterwards.</p>
+    </details>
+
+    <details>
+      <summary>I bought Pro but it isn’t unlocked.</summary>
+      <p>Tap “Restore purchases” in the Pro screen and sign in with the Apple ID you used to buy it. Pro is a one-time purchase – not a subscription.</p>
+    </details>
+
+    <details>
+      <summary>How do I get a refund?</summary>
+      <p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    </details>
+
+    <details>
+      <summary>How do I delete all my data?</summary>
+      <p>Go to Settings → “Delete everything”. This also removes stored bank credentials. Deleting the app also removes all data from your iPhone.</p>
+    </details>
+
+    <footer>© 2026 LocalFinance</footer>
+  </section>
+</main>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var saved = null;
+    try { saved = localStorage.getItem("lf-lang"); } catch (e) {}
+    var lang = saved || ((navigator.language || "de").toLowerCase().indexOf("de") === 0 ? "de" : "en");
+    function set(l) {
+      root.lang = l;
+      document.querySelectorAll(".lang button").forEach(function (b) {
+        b.setAttribute("aria-pressed", String(b.dataset.set === l));
+      });
+      try { localStorage.setItem("lf-lang", l); } catch (e) {}
+    }
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.addEventListener("click", function () { set(b.dataset.set); });
+    });
+    set(lang);
+  })();
+</script>
+</body>
+</html>
