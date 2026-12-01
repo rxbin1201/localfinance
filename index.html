@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LocalFinance – Support</title>
-<meta name="description" content="Hilfe und Kontakt für LocalFinance – deine Finanzen, nur auf deinem iPhone.">
+<title>LocalFinance – Haushaltsbuch ohne Cloud</title>
+<meta name="description" content="LocalFinance: dein privates Haushaltsbuch fürs iPhone. Umsätze direkt per FinTS von deiner Bank, alle Daten nur auf deinem iPhone. Kein Konto, kein Tracking, kein Abo.">
+<meta name="theme-color" content="#000000">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
+<main class="home">
   <header>
-    <p class="eyebrow">LocalFinance · Support</p>
+    <p class="eyebrow">LocalFinance</p>
     <div class="lang" role="group" aria-label="Sprache / Language">
       <button type="button" data-set="de" aria-pressed="true">DE</button>
       <button type="button" data-set="en" aria-pressed="false">EN</button>
@@ -19,30 +20,85 @@
 
   <!-- ===================== DEUTSCH ===================== -->
   <section data-lang="de">
-    <h1>Wie können wir helfen?</h1>
-    <p class="lead">Deine Finanzen. Nur auf deinem iPhone. Kein Abo.</p>
+    <div class="hero">
+      <h1>Deine Finanzen.<br>Nur auf deinem iPhone.</h1>
+      <p class="lead">LocalFinance ist dein privates Haushaltsbuch. Umsätze kommen direkt von deiner Bank, alles bleibt verschlüsselt auf deinem Gerät. Kein Benutzerkonto, kein eigener Server, keine Werbung, kein Tracking, kein Abo.</p>
+      <div class="badges">
+        <span class="pill strong">Bald im App Store</span>
+        <span class="pill">iPhone · iOS 26</span>
+        <span class="pill">Deutsch &amp; English</span>
+      </div>
+    </div>
 
-    <div class="contact">
+    <h2>Direkt von deiner Bank</h2>
+    <p class="sub">Über den deutschen Bankenstandard FinTS verbindet sich dein iPhone direkt mit dem Server deiner Bank – ohne Zwischenanbieter, der deine Bankdaten sieht. Du bestätigst die Anmeldung in deiner Banking-App, LocalFinance liest Umsätze und Kontostände. Überweisungen kann die App nicht ausführen.</p>
+    <div class="chips">
+      <span>Volksbanken &amp; Raiffeisenbanken</span>
+      <span>Sparkassen</span>
+      <span>Sparda-Banken</span>
+      <span>ING</span>
+      <span>DKB</span>
+      <span>Postbank</span>
+    </div>
+    <p class="hint">Weitere Konten wie Bargeld, Depot oder Kreditkarte führst du einfach von Hand.</p>
+
+    <h2>Überblick statt Zettelwirtschaft</h2>
+    <div class="grid">
+      <div class="card"><h3>Vermögen auf einen Blick</h3><p>Gesamtvermögen und alle Kontostände, jede Bank in ihrer Farbe.</p></div>
+      <div class="card"><h3>Kategorien automatisch</h3><p>Umsätze werden nach Händler und Buchungstext einsortiert. Eigene Regeln merken sich deine Korrekturen für alle künftigen Buchungen.</p></div>
+      <div class="card"><h3>Smarte Kategorien</h3><p>Was noch unter „Sonstiges“ steht, ordnet die App anhand deiner bisherigen Buchungen ein – mit dem Sprachmodell von iOS, komplett auf dem iPhone.</p></div>
+      <div class="card"><h3>Analyse</h3><p>Monatsüberblick, Rückblick und Ausgaben nach Kategorie – damit du siehst, wohin dein Geld geht.</p></div>
+      <div class="card"><h3>Abos &amp; Fixkosten</h3><p>Wiederkehrende Zahlungen werden automatisch erkannt. Geplante Zahlungen kannst du selbst anlegen.</p></div>
+      <div class="card"><h3>Budgets</h3><p>Monatliche Grenzen je Kategorie, auf Wunsch mit Mitteilung bei 80 % und 100 %.</p></div>
+      <div class="card"><h3>Sparziele</h3><p>Ziele mit Betrag und Verlauf, damit du siehst, wie weit du schon bist.</p></div>
+      <div class="card"><h3>Gehalt mit eigenem Termin</h3><p>Kommt dein Gehalt z. B. am letzten Bankarbeitstag für den Folgemonat, zählt es zum richtigen Monat.</p></div>
+      <div class="card"><h3>Eigenüberweisungen &amp; Duplikate</h3><p>Geld zwischen deinen eigenen Konten zählt nicht als Ausgabe. Doppelte Buchungen findet die App für dich.</p></div>
+    </div>
+
+    <h2>Privat aus Prinzip</h2>
+    <div class="grid">
+      <div class="card"><h3>Nur auf deinem iPhone</h3><p>Kein Benutzerkonto, kein Server des Anbieters, keine Analyse-Dienste. Wir können deine Daten weder sehen noch weitergeben.</p></div>
+      <div class="card"><h3>App-Sperre</h3><p>Schutz mit Face ID oder Gerätecode. Beträge blendest du per Schütteln aus.</p></div>
+      <div class="card"><h3>Zugangsdaten im Schlüsselbund</h3><p>Anmeldename und – nur wenn du willst – PIN liegen im Schlüsselbund dieses iPhones, nicht in iCloud und nicht in Backups.</p></div>
+      <div class="card"><h3>Backup &amp; Export</h3><p>Backup als Datei, auf Wunsch mit Passwort verschlüsselt, optional täglich in deinem eigenen iCloud Drive. Export als CSV.</p></div>
+      <div class="card"><h3>Alles löschen</h3><p>Ein Tipp entfernt alle Daten inklusive gespeicherter Bankzugänge.</p></div>
+      <div class="card"><h3>Erst ausprobieren</h3><p>Die App startet mit Demo-Daten. Deine eigenen Daten liegen in einem getrennten Bereich.</p></div>
+    </div>
+
+    <h2>Dein Stil</h2>
+    <p class="sub">Hell oder Dunkel, mehrere Akzentfarben, Deutsch oder Englisch – unabhängig von der Sprache deines iPhones. Gebaut mit SwiftUI und den Schriftgrößen von iOS, also auch mit großer Schrift gut lesbar.</p>
+
+    <div class="contact" id="support">
+      <h2>Support</h2>
       <p>Fragen, Probleme oder Ideen? Schreib uns – wir antworten in der Regel innerhalb von zwei Werktagen.</p>
       <a class="mail" href="mailto:localfinance@icloud.com?subject=LocalFinance%20Support">localfinance@icloud.com</a>
-      <p class="hint">Hilfreich: iPhone-Modell, iOS-Version, App-Version (Einstellungen) und bei Bankfehlern den Text unter „Details“. Bitte schick uns niemals PIN, TAN oder Zugangsdaten.</p>
+      <p class="hint">Hilfreich: iPhone-Modell, iOS-Version, App-Version (Einstellungen → Info) und bei Bankfehlern den Text unter „Details“. Bitte schick uns niemals PIN, TAN oder Zugangsdaten.</p>
     </div>
 
     <h2>Häufige Fragen</h2>
 
     <details>
       <summary>Wo werden meine Daten gespeichert?</summary>
-      <p>Auf deinem iPhone – und, nur wenn du das iCloud-Backup einschaltest, verschlüsselt in deinem eigenen iCloud. LocalFinance hat kein Benutzerkonto, keinen eigenen Server, keine Analyse-Dienste und kein Tracking. Wir können deine Daten weder sehen noch wiederherstellen.</p>
+      <p>Auf deinem iPhone – und nur wenn du das iCloud-Backup einschaltest, verschlüsselt in deinem eigenen iCloud Drive. LocalFinance hat kein Benutzerkonto, keinen eigenen Server, keine Analyse-Dienste und kein Tracking. Wir können deine Daten weder sehen noch wiederherstellen.</p>
     </details>
 
     <details>
       <summary>Welche Banken kann ich verbinden?</summary>
-      <p>Der Abruf läuft per FinTS direkt von deinem iPhone zu deiner Bank – ohne Zwischenanbieter. Unterstützt werden derzeit Volksbanken/Raiffeisenbanken und die ING; weitere Banken folgen. Alle anderen Konten kannst du per CSV-Import aus dem Online-Banking oder manuell führen.</p>
+      <p>Volksbanken und Raiffeisenbanken, Sparkassen, Sparda-Banken, ING, DKB und Postbank. Der Abruf läuft per FinTS direkt von deinem iPhone zu deiner Bank. Alle anderen Konten kannst du von Hand führen.</p>
+    </details>
+
+    <details>
+      <summary>Wie verbinde ich meine Bank?</summary>
+      <ul>
+        <li>Tippe auf „+“ oben rechts → „Konto hinzufügen“ → „Mit Bank verbinden“.</li>
+        <li>Wähle deine Bank (bei Sparkassen und Volksbanken zusätzlich dein Institut) und gib deinen Online-Banking-Anmeldenamen und deine PIN ein.</li>
+        <li>Bestätige die Anmeldung in deiner Banking-App. Danach siehst du die Umsätze und wählst, welche Konten du übernehmen willst.</li>
+      </ul>
     </details>
 
     <details>
       <summary>Was passiert mit meinen Bank-Zugangsdaten?</summary>
-      <p>Anmeldename und – nur wenn du es erlaubst – PIN liegen im Schlüsselbund dieses iPhones: nicht in iCloud, nicht in Backups. „Verbindung trennen“ entfernt sie wieder.</p>
+      <p>Anmeldename und – nur wenn du „PIN auf diesem iPhone merken“ einschaltest – PIN liegen im Schlüsselbund dieses iPhones: nicht in iCloud, nicht in Backups. „Verbindung trennen“ entfernt sie wieder. Die App kann nur lesen und keine Überweisungen ausführen.</p>
     </details>
 
     <details>
@@ -56,14 +112,28 @@
     </details>
 
     <details>
-      <summary>Wie sichere ich meine Daten oder ziehe auf ein neues iPhone um?</summary>
-      <p>Unter Einstellungen → Backup &amp; Export erstellst du ein Backup (optional mit Passwort verschlüsselt). Lege es z. B. in der Dateien-App ab und spiele es auf dem neuen iPhone über „Backup wiederherstellen“ ein. Dort kannst du auch „Automatisch in iCloud sichern“ einschalten: Dann liegt jeden Tag ein verschlüsseltes Backup in deinem iCloud Drive, das du auf dem neuen iPhone über „Aus iCloud wiederherstellen“ einspielst. Bankzugänge musst du danach neu eingeben.</p>
+      <summary>Eine Buchung ist falsch eingeordnet. Wie korrigiere ich das?</summary>
+      <p>Öffne die Buchung und wähle eine andere Kategorie. Beim Speichern fragt die App, ob sie diesen Händler immer so einordnen soll – daraus wird eine Regel, die auch künftige Buchungen richtig einordnet. Unter Einstellungen → Kategorien findest du Kategorie-Regeln, Smarte Kategorien und „Buchungen neu einordnen“.</p>
     </details>
 
+    <details>
+      <summary>Was sind Eigenüberweisungen?</summary>
+      <p>Überweisungen zwischen deinen eigenen Konten sind weder Einnahme noch Ausgabe. Trage unter Einstellungen → Konten → Eigenüberweisungen die Namen ein, unter denen deine Konten laufen – dann erkennt die App solche Buchungen automatisch.</p>
+    </details>
 
     <details>
-      <summary>Wie bekomme ich eine Erstattung?</summary>
-      <p>Käufe laufen über Apple. Eine Erstattung beantragst du unter <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <summary>Wie sichere ich meine Daten oder ziehe auf ein neues iPhone um?</summary>
+      <p>Unter Einstellungen → Backup &amp; Export erstellst du ein Backup (optional mit Passwort verschlüsselt). Lege es z. B. in der Dateien-App ab und spiele es auf dem neuen iPhone über „Backup wiederherstellen“ ein. Dort kannst du auch „Automatisch in iCloud sichern“ einschalten: Dann liegt jeden Tag ein verschlüsseltes Backup in deinem iCloud Drive, das du auf dem neuen iPhone über „Aus iCloud wiederherstellen“ einspielst. Bankzugänge gibst du danach neu ein.</p>
+    </details>
+
+    <details>
+      <summary>Wie komme ich von den Demo-Daten zu meinen eigenen?</summary>
+      <p>Tippe in den Einstellungen oben auf „Mit deinen Daten starten“. Deine eigenen Daten liegen getrennt von den Demo-Daten; zurück geht es jederzeit unter Einstellungen → Demo.</p>
+    </details>
+
+    <details>
+      <summary>Kostet LocalFinance etwas?</summary>
+      <p>Nein. Es gibt kein Abo, keine In-App-Käufe und keine Werbung.</p>
     </details>
 
     <details>
@@ -76,30 +146,85 @@
 
   <!-- ===================== ENGLISH ===================== -->
   <section data-lang="en">
-    <h1>How can we help?</h1>
-    <p class="lead">Your finances. Only on your iPhone. No subscription.</p>
+    <div class="hero">
+      <h1>Your finances.<br>Only on your iPhone.</h1>
+      <p class="lead">LocalFinance is your private household budget. Transactions come straight from your bank, and everything stays encrypted on your device. No user account, no server of ours, no ads, no tracking, no subscription.</p>
+      <div class="badges">
+        <span class="pill strong">Coming soon to the App Store</span>
+        <span class="pill">iPhone · iOS 26</span>
+        <span class="pill">Deutsch &amp; English</span>
+      </div>
+    </div>
 
-    <div class="contact">
+    <h2>Straight from your bank</h2>
+    <p class="sub">Using the German banking standard FinTS, your iPhone connects directly to your bank’s server – no third party in between that sees your banking data. You approve the login in your banking app, and LocalFinance reads transactions and balances. The app cannot make transfers.</p>
+    <div class="chips">
+      <span>Volksbanken &amp; Raiffeisenbanken</span>
+      <span>Sparkassen</span>
+      <span>Sparda-Banken</span>
+      <span>ING</span>
+      <span>DKB</span>
+      <span>Postbank</span>
+    </div>
+    <p class="hint">Keep any other account – cash, brokerage, credit card – manually.</p>
+
+    <h2>Clarity instead of clutter</h2>
+    <div class="grid">
+      <div class="card"><h3>Net worth at a glance</h3><p>Your total and every account balance, each bank in its own color.</p></div>
+      <div class="card"><h3>Automatic categories</h3><p>Transactions are sorted by merchant and booking text. Your own rules remember corrections for all future transactions.</p></div>
+      <div class="card"><h3>Smart categories</h3><p>Anything still under “Other” is sorted based on your past transactions – using iOS’s built-in language model, entirely on your iPhone.</p></div>
+      <div class="card"><h3>Insights</h3><p>Monthly overview, review and spending by category, so you see where your money goes.</p></div>
+      <div class="card"><h3>Subscriptions &amp; fixed costs</h3><p>Recurring payments are detected automatically. You can add scheduled payments yourself.</p></div>
+      <div class="card"><h3>Budgets</h3><p>Monthly limits per category, with optional notifications at 80 % and 100 %.</p></div>
+      <div class="card"><h3>Savings goals</h3><p>Goals with an amount and history, so you see how far you’ve come.</p></div>
+      <div class="card"><h3>Salary on its own schedule</h3><p>Paid on the last business day for the following month? It counts toward the right month.</p></div>
+      <div class="card"><h3>Own transfers &amp; duplicates</h3><p>Money moved between your own accounts doesn’t count as spending. The app finds duplicate transactions for you.</p></div>
+    </div>
+
+    <h2>Private by design</h2>
+    <div class="grid">
+      <div class="card"><h3>Only on your iPhone</h3><p>No user account, no server of ours, no analytics. We can neither see nor share your data.</p></div>
+      <div class="card"><h3>App lock</h3><p>Protected with Face ID or your passcode. Shake to hide amounts.</p></div>
+      <div class="card"><h3>Credentials in the keychain</h3><p>Your login name and – only if you want – your PIN stay in this iPhone’s keychain, not in iCloud and not in backups.</p></div>
+      <div class="card"><h3>Backup &amp; export</h3><p>Backup as a file, optionally password-encrypted, optionally daily to your own iCloud Drive. Export as CSV.</p></div>
+      <div class="card"><h3>Delete everything</h3><p>One tap removes all data, including stored bank logins.</p></div>
+      <div class="card"><h3>Try it first</h3><p>The app starts with demo data. Your own data lives in a separate area.</p></div>
+    </div>
+
+    <h2>Your style</h2>
+    <p class="sub">Light or dark, several accent colors, German or English – independent of your iPhone’s language. Built with SwiftUI and iOS text sizes, so it stays readable with large text, too.</p>
+
+    <div class="contact" id="support-en">
+      <h2>Support</h2>
       <p>Questions, problems or ideas? Email us – we usually reply within two business days.</p>
       <a class="mail" href="mailto:localfinance@icloud.com?subject=LocalFinance%20Support">localfinance@icloud.com</a>
-      <p class="hint">Helpful: iPhone model, iOS version, app version (Settings) and, for bank errors, the text under “Details”. Never send us your PIN, TAN or login credentials.</p>
+      <p class="hint">Helpful: iPhone model, iOS version, app version (Settings → Info) and, for bank errors, the text under “Details”. Never send us your PIN, TAN or login credentials.</p>
     </div>
 
     <h2>FAQ</h2>
 
     <details>
       <summary>Where is my data stored?</summary>
-      <p>On your iPhone – and, only if you turn on iCloud backup, encrypted in your own iCloud. LocalFinance has no user account, no server of its own, no analytics and no tracking. We can neither see nor restore your data.</p>
+      <p>On your iPhone – and, only if you turn on iCloud backup, encrypted in your own iCloud Drive. LocalFinance has no user account, no server of its own, no analytics and no tracking. We can neither see nor restore your data.</p>
     </details>
 
     <details>
       <summary>Which banks can I connect?</summary>
-      <p>Transactions are fetched via FinTS directly from your iPhone to your bank – no third party in between. Currently supported: German Volksbanken/Raiffeisenbanken and ING; more banks will follow. Any other account can be imported via CSV from your online banking or kept manually.</p>
+      <p>German Volksbanken and Raiffeisenbanken, Sparkassen, Sparda-Banken, ING, DKB and Postbank. Transactions are fetched via FinTS directly from your iPhone to your bank. Any other account can be kept manually.</p>
+    </details>
+
+    <details>
+      <summary>How do I connect my bank?</summary>
+      <ul>
+        <li>Tap “+” in the top right → “Add account” → “Connect bank”.</li>
+        <li>Choose your bank (for Sparkassen and Volksbanken also your branch) and enter your online banking login name and PIN.</li>
+        <li>Approve the login in your banking app. You’ll then see the transactions and choose which accounts to add.</li>
+      </ul>
     </details>
 
     <details>
       <summary>What happens to my bank credentials?</summary>
-      <p>Your login name and – only if you allow it – your PIN are stored in this iPhone’s keychain: not in iCloud, not in backups. “Disconnect” removes them.</p>
+      <p>Your login name and – only if you turn on “Remember PIN on this iPhone” – your PIN are stored in this iPhone’s keychain: not in iCloud, not in backups. “Disconnect” removes them. The app can only read data and cannot make transfers.</p>
     </details>
 
     <details>
@@ -113,14 +238,28 @@
     </details>
 
     <details>
+      <summary>A transaction has the wrong category. How do I fix it?</summary>
+      <p>Open the transaction and pick another category. When you save, the app asks whether to always categorise this merchant that way – this creates a rule that also sorts future transactions correctly. Under Settings → Categories you’ll find category rules, smart categories and “Re-categorise transactions”.</p>
+    </details>
+
+    <details>
+      <summary>What are own transfers?</summary>
+      <p>Transfers between your own accounts are neither income nor spending. Under Settings → Accounts → Own transfers, enter the names your accounts are held under – the app then detects such transactions automatically.</p>
+    </details>
+
+    <details>
       <summary>How do I back up my data or move to a new iPhone?</summary>
       <p>Go to Settings → Backup &amp; export to create a backup (optionally password-encrypted). Save it e.g. in the Files app and import it on the new iPhone via “Restore backup”. You can also turn on “Back up to iCloud automatically”: an encrypted backup is then saved to your iCloud Drive every day, which you restore on the new iPhone via “Restore from iCloud”. You’ll need to re-enter your bank logins afterwards.</p>
     </details>
 
+    <details>
+      <summary>How do I switch from demo data to my own?</summary>
+      <p>In Settings, tap “Start with your data” at the top. Your own data is kept separate from the demo data; you can go back any time under Settings → Demo.</p>
+    </details>
 
     <details>
-      <summary>How do I get a refund?</summary>
-      <p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <summary>Does LocalFinance cost anything?</summary>
+      <p>No. There is no subscription, no in-app purchase and no advertising.</p>
     </details>
 
     <details>
